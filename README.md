@@ -25,8 +25,6 @@ ReFlow-Net
 
 A multi-stream deep learning model for short- to medium-range agricultural return flow forecasting
 
-DOI
-
 Authors
 
 Seyd Teymoor Seydi, Kendra Figgins, David Hoekema, John T. Abatzoglou, Ashok Mishra, Amir AghaKouchak, Ali Mirchi, Dale Hamilton, Mojtaba Sadegh
